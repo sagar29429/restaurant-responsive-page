@@ -113,6 +113,7 @@ header{
     grid-template-columns: repeat(2, 1fr);
     align-items: center;
     gap: 2rem;
+    padding : 140px 10% 70px;
 }
 
 .home-text h1{
@@ -335,14 +336,24 @@ header{
     justify-content: center;
     border-radius: 50%;
     margin-right: 10px;
-    transition: all .40s ease;
-}
+    transition: all .4s ease;
+}  
+   /* all .40s ease; */
 
+.social a i{
+    color:#fff;
+    font-size: 20px;
+    transition:all .4s ease;
+}
 .social a:hover{
     transform: translateY(-8px);
     background: #fff;
-    color: var(--main-color);
+    /* color: var(--main-color); */
 }
+
+.social a:hover i{
+    color: #1e1c2a;
+}   
 
 @media (max-width: 991px){
     header{
@@ -392,6 +403,7 @@ header{
         grid-template-columns: 1fr;
         text-align: center;
     }
+   
 
     .home-text h1{
         font-size: 4rem;
